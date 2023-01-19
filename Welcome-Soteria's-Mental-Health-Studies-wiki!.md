@@ -1,5 +1,3 @@
-# Welcome Soteria's Mental Health Studies wiki!
-
 Soteria uses [Google Colab](https://colab.research.google.com/) to view and edit notebooks. We currently are only able to use the free tier of Google Colab though, hence we encourage contributers to use [local ipython/jupyther runtimes/kernels](https://research.google.com/colaboratory/local-runtimes.html) to run notebooks that require higher compute/GPUs.
 
 A succinct guide on how to use Google Colab with GitHub can be found [here](https://bebi103a.github.io/lessons/02/git_with_colab.html).
