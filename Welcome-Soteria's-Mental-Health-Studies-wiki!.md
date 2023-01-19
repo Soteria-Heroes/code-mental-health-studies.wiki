@@ -10,3 +10,4 @@ A succinct guide on how to use Google Colab with GitHub can be found [here](http
 
 - Do not forget to explicitly save to GitHub when you are finished with your work. From Google Colab: `"File" -> "Save a Copy in GitHub"`. This will in effect commit any changes to your notebook to Soteria's git repository, or create a new file if it does not exist.
 
+- Only commit/add Notebooks that are fully functional and that include instructions on how to run the notebook, if that is not self-evident. This includes alerting other Soteristas of high CPU/GPU/memory requirements for running specific notebooks.
