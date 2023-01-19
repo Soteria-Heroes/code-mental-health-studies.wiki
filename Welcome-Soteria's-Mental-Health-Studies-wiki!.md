@@ -4,6 +4,4 @@ A succinct guide on how to use Google Colab with GitHub can be found [here](http
 
 When adding notebooks to GitHub, be kind to your fellow *Soteristas* and include a link to Google Colab like [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]() at the top of the notebook. To do so, please click on the tickbox labeled "Include a link to Colaboratory" as shown in the screenshot below:
 
-[[images/saving-from-collab-to-github-with-colab-button.png]]
-<img src="images/saving-from-collab-to-github-with-colab-button.png">
 ![testing](https://github.com/Soteria-Heroes/code-mental-health-studies/blob/main/images/saving-from-collab-to-github-with-colab-button.png)
