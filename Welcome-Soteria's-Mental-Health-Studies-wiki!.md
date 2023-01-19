@@ -7,3 +7,6 @@ A succinct guide on how to use Google Colab with GitHub can be found [here](http
 ![testing](https://github.com/Soteria-Heroes/code-mental-health-studies/blob/main/images/saving-from-collab-to-github-with-colab-button.png)
 
 - Always make sure to select the correct repository, branch and path, as Google Colab does not necessarily sets these when saving notebooks.
+
+- Do not forget to explicitly save to GitHub when you are finished with your work. From Google Colab: `"File" -> "Save a Copy in GitHub"`. This will in effect commit any changes to your notebook to Soteria's git repository, or create a new file if it does not exist.
+
