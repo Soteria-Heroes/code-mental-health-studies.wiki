@@ -4,5 +4,5 @@ A succinct guide on how to use Google Colab with GitHub can be found [here](http
 
 When adding notebooks to GitHub, be kind to your fellow *Soteristas* and include a link to Google Colab like [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]() at the top of the notebook. To do so, please click on the tickbox labeled "Include a link to Colaboratory" as shown in the screenshot below:
 
-![Google Colab GitHub save/commit](images/saving-from-collab-to-github-with-colab-button.png?raw=true "Google Colab GitHub save/commit")
+[[images/saving-from-collab-to-github-with-colab-button.png]]
 
